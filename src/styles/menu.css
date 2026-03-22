@@ -1,0 +1,165 @@
+#menu {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    padding: 0px 15px 0px 15px;
+
+}
+
+#dishes {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    gap: 24px;
+    margin-top:32px;
+    flex-wrap: wrap;
+}
+
+.dish {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border-radius: 20px;
+    gap: 18px;
+    padding: 20px;
+    background-color: #eaeff0;
+    box-shadow: 0px  0px 12px 4px rgba(0, 0, 0, 0.1);
+    position: relative;
+    overflow: hidden;
+    width: calc(33% - 20px); /* 🔥 4 por linha */
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.6s ease, transform 0.6s ease;
+
+}
+
+.dish-heart {
+    position: absolute;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.563rem;
+    color: #fff9ea;
+    width: 70px;
+    height: 70px;
+    top: -10px;
+    border-radius: 0px 37.5px  0px 42.5px;
+    top: 10px;
+    right: 10px;
+    background: white;
+    padding: 8px;
+    border-radius: 50%;
+    z-index: 2; /* 🔥 garante que fique na frente */
+    cursor: pointer;
+}
+
+
+.dish-price {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.dish-price h4 {
+    font-family: Helvetica, sans-serif;
+    font-weight: 500;
+    font-size: 18px;
+
+}
+.dish-title {
+  font-family: 'Anton', sans-serif;
+  font-size: 18px;
+  font-weight: 500;
+}
+
+.dish-description {
+  font-family: 'Helvetica', sans-serif;
+  font-size: 14px;
+  font-weight: 100;
+  color: #434343;
+  text-align: center;
+}
+
+@media screen and (max-width: 1170px) {
+    #dishes {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .dish {
+        width: calc(50% - 12px);
+    }
+}
+
+@media screen and (max-width: 600px) {
+
+    .dish {
+        width:100%;
+    }
+
+    #menu .section-subtitle {
+        text-align: center;
+    }
+}
+
+.thumbs {
+    display: flex;
+    justify-content: center;
+    gap: 5px;
+    margin-top: 10px;
+}
+
+.thumbs img {
+    width: 40px;
+    cursor: pointer;
+    opacity: 0.6;
+    transition: 0.3s;
+    border-radius: 5px;
+}
+
+.thumbs img:hover {
+    opacity: 1;
+    transform: scale(1.2);
+}
+
+.main-img {
+    transition: 0.7s;
+    max-width: 100%;
+    border-radius: 20px;
+}
+
+.dish-image .main-img img:hover {
+    transform: scale(2);
+}
+
+.dish-star {
+    cursor: pointer;
+    font-size: 20px;
+    color: gray;
+    transition: transform 0.2s, color 0.2s;
+    top: 10px;
+    right: 10px;
+    background: white;
+    padding: 8px;
+    border-radius: 50%;
+    z-index: 2; /* 🔥 garante que fique na frente */
+    cursor: pointer;
+    position: absolute;
+}
+
+.dish-star.active {
+    color: red;
+}
+
+.dish-star:active {
+    transform: scale(0.85);
+}
+
+
+/* quando aparece */
+.dish.show {
+  opacity: 1;
+  transform: translateY(0);
+}

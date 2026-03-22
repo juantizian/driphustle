@@ -1,0 +1,231 @@
+#home {
+    display: flex;
+    min-height: calc(100vh - 91px);
+    position: relative;
+}
+
+#cta {
+    width: 35%;
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+    margin-top: 5%;
+}
+
+#cta .title {
+    font-size: 4rem;
+    color: #1d1d1d;
+}
+
+#cta .title span {
+    color: #e9a209;
+}
+
+#cta .description {
+    font-size: 1.2rem;
+}
+
+#cta_button {
+    display: flex;
+    gap: 24px;
+}
+
+#cta_button a {
+    text-decoration: none;
+    color: #1d1d1d;
+}
+
+#phone_button {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    background-color: #ffffff;
+    padding: 8px 14px;
+    font-weight: 500;
+    box-shadow: 0px 0px 12px 4px rgba(0, 0, 0, 0.1);
+    border-radius: 12px;
+}
+
+#phone_button button {
+    box-shadow: none;
+}
+
+#banner {
+    display: flex;
+    align-items: start;
+    justify-content: end;
+    width: 70%;
+}
+
+#banner img {
+    height: 100%;
+    width: fit-content;
+}
+
+.shape {
+    background-color: #1b1300;
+    width: 50%;
+    height: 100%;
+    position: absolute;
+    border-radius: 40% 30% 0% 20%;
+    top: 0;
+    right: 0;
+    z-index: 1;
+}
+
+@media screen and (max-width: 1170px) {
+    #home {
+        height: 100%;
+        padding-top: 0px;
+    }
+
+    #banner, 
+    #banner img,
+    #home  .shape {
+        display: none;
+    }
+
+    #cta {
+        width: 100%;
+        align-items: center;
+        text-align: center;
+    }
+}
+
+@media screen and (max-width: 450px) {
+    #phone_button button {
+        display: none;
+    }
+}
+
+#cta_buttons a {
+    text-decoration: none;
+    color: #1d1d1d;
+}
+
+.hero {
+    width: 100%;
+    height: 100vh;
+
+    background-image: url(../images/ChatGPT\ Image\ 16\ de\ mar.\ de\ 2026\,\ 21_02_05.png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    background-attachment: fixed; /* 🔥 ISSO CRIA O PARALLAX */    
+}
+
+/* escurecer a imagem (opcional, deixa mais profissional) */
+.hero::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+
+    background: rgba(0, 0, 0, 0.4);
+}
+
+/* conteúdo fica na frente */
+.hero-content {
+    position: relative;
+    z-index: 1;
+
+    color: white;
+    text-align: center;
+}
+
+.hero-content h1 {
+    position: relative;
+    font-size: 7rem;
+    font-weight: 800;
+    line-height: 50px;
+    font-family: "Bebas Neue", sans-serif;
+}
+
+/* palavra DRIP */
+.drip {
+    position: relative;
+    z-index: 2;
+    color: black;
+}
+
+/* palavra HUSTLE */
+.hustle {
+    position: relative;
+    z-index: 1;
+    color: rgb(212, 3, 3);
+    margin-left: -20px; /* 🔥 puxa pra baixo do DRIP */
+}
+
+.hero-content h1 .drip {
+    color: black;
+    z-index: 5;
+}
+
+.hero-content h1 .hustle {
+    color: rgb(212, 3, 3);
+    z-index: 4;
+}
+
+.hero-content p {
+    font-size: 1.2rem;
+    margin-bottom: 20px;
+}
+
+.hero-content button {
+    padding: 12px 25px;
+    border: none;
+    background: #ff3c3c;
+    color: white;
+    font-size: 1rem;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 1;
+
+    text-align: center;
+    color: white;
+}
+
+/* 🔥 TÍTULO PRINCIPAL */
+.hero-title {
+    font-size: 5rem;
+    font-weight: 800;
+    line-height: 1.1;
+
+    letter-spacing: 2px;
+    text-transform: uppercase;
+
+    margin-bottom: 20px;
+}
+
+/* subtítulo */
+.hero-subtitle {
+    font-size: 1.2rem;
+    letter-spacing: 3px;
+    margin-bottom: 30px;
+}
+
+/* botão */
+.hero-btn {
+    padding: 14px 30px;
+    background: white;
+    color: black;
+    border: none;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.hero-btn:hover {
+    background: black;
+    color: white;
+}
